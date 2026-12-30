@@ -2,7 +2,7 @@
 
 I design and ship production mobile and AI-powered products, bridging **client-side engineering (Kotlin / Jetpack Compose)**, **product strategy**, and **end-to-end AI systems architecture** (on-device + cloud inference, evaluation harnesses, guardrails, and cost/latency trade-offs).
 
-Based in Germany · [LinkedIn](https://linkedin.com/in/YOUR-HANDLE) · [Writing / Portfolio](https://YOUR-SITE) · [Email](mailto:YOUR-EMAIL)
+Based in Germany · [LinkedIn](https://www.linkedin.com/in/kalum-fernando-34502718/) · [Writing / Portfolio](https://YOUR-SITE) · [Email](mailto:kalumpdn@gmail.com)
 
 ---
 
